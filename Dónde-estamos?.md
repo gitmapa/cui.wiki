@@ -21,7 +21,10 @@
 - [ ] Consulta de CUI por dirección
 - [ ] Consulta de CUEANEXO por código
 - [ ] Consulta de CUEANEXO por dirección
+- [ ] Crear el manual de usuarios hasta este punto
 - [ ] Generar listado (visualización y descarga) de CUI
 - [ ] Generar listado (visualización y descarga) de CUENAEXOS
+- [ ] Actualizar el manual de usuarios
 - [ ] Modificación de CUI
 - [ ] Alta de CUI
+- [ ] Actualizxar el manual de usuarios
