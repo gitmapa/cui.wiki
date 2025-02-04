@@ -1,21 +1,21 @@
 ## Tareas
 
-[ ] Definir estructura de la base de datos en base al análisis realizado en el área.
+Definir estructura de la base de datos en base al análisis realizado en el área.
 - [ ] Diseño de la base
 - [ ] Documentación de la base
 - [ ] Scripts de creación de la base
 - [ ] DER (usamos [Lucid Chart](https://www.lucidchart.com/pages/))
 
-[ ] Completar las tablas básicas de la BBDD con datos consolidados.
+Completar las tablas básicas de la BBDD con datos consolidados.
 - [ ] Tabla direcciones completa y consolidada
 - [ ] Tabla cuis completa y consolidada
 - [ ] Base de Padrón Nación vinxculada
 - [ ] Vista de listado de establecimientos creada
 
-[x] Crear repositorio de código.
+Crear repositorio de código.
 - [x] Es este mismo GIT!
 
-[ ] Desarrollar primer prototipo con funcionalidades básicas.
+Desarrollar primer prototipo con funcionalidades básicas.
 - [ ] Login
 - [ ] Consulta de CUI por código
 - [ ] Consulta de CUI por dirección
