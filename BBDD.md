@@ -1,0 +1,1 @@
+### Acá va todo lo relacionado a la BBDD, desde el diseño, los comentarios, el link al DER y los scripts
