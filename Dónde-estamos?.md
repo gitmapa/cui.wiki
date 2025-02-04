@@ -12,7 +12,7 @@
 - [ ] Base de Padrón Nación vinxculada
 - [ ] Vista de listado de establecimientos creada
 
-[ ] Crear repositorio de código.
+[x] Crear repositorio de código.
 - [x] Es este mismo GIT!
 
 [ ] Desarrollar primer prototipo con funcionalidades básicas.
