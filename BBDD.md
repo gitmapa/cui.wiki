@@ -12,7 +12,9 @@
 * Vista de listado de establecimientos creada: Define claramente los criterios de filtrado y ordenamiento para esta vista, asegurando su utilidad para los usuarios finales.
 
 
+
 ***
+
 
 ## Diseño
 Vamos a trabajar en la etapa de desarrollo con una seleccion de 20 cuis cubriendo las distintas dificultades que debe abordar el diseño y el desarrollo, por ejemplo, direcciones en villas.
