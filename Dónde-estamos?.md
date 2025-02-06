@@ -1,10 +1,10 @@
 ## Tareas
 
 ### Definir estructura de la base de datos en base al análisis realizado en el área.
-- [ ] Diseño de la base
-- [ ] Documentación de la base
-- [ ] Scripts de creación de la base
-- [ ] DER (usamos [Lucid Chart](https://www.lucidchart.com/pages/))
+- [x] Diseño de la base
+- [x] Documentación de la base
+- [x] Scripts de creación de la base
+- [x] DER (usamos [Lucid Chart](https://www.lucidchart.com/pages/))
 
 ### Completar las tablas básicas de la BBDD con datos consolidados.
 - [ ] Tabla direcciones completa y consolidada
