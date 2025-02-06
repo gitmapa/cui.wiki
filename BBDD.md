@@ -100,8 +100,8 @@ Vamos a trabajar en la etapa de desarrollo con una seleccion de 20 cuis cubriend
 > descripcion (texto);
 
 ## Relaciones clave
-Un edificio puede tener varias direcciones, pero solo una es principal; debe tener un único predio, un único estado y un único uso.
-Un establecimiento pertenece a un único edificio y tiene una única dirección.
+* Un edificio puede tener varias direcciones, pero solo una es principal; debe tener un único predio, un único estado y un único uso.
+* Un establecimiento pertenece a un único edificio y tiene una única dirección.
 
 ## Dudas a consultar
 
