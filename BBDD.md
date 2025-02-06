@@ -39,7 +39,7 @@ Vamos a trabajar en la etapa de desarrollo con una seleccion de 20 cuis cubriend
 
 > ultima_edicion_fecha (fecha),
 
-> ultima_edicion_usuario (fecha);
+> ultima_edicion_usuario_id (int);
 
 ### direcciones 
 
